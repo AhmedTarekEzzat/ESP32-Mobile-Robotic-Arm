@@ -6,20 +6,6 @@ Developed by Engineering students at the **Egyptian Chinese University (ECU)** �
 
 ---
 
-## 📸 Project Showcase
-
-| Robot Assembly | Gripper & Arm Mechanism |
-| :---: | :---: |
-| ![Robot Assembly](media/robot_front.jpg) | ![Arm Closeup](media/robot_closeup.jpg) |
-
-| Smartphone Controller UI | ECU Project Team |
-| :---: | :---: |
-| ![Controller UI](media/app_interface.jpg) | ![Team](media/team_photo.jpg) |
-
-> 🎥 **Demo Videos:** Check the [`/media`](media/) folder to watch the arm picking up small items (`demo_grip.mp4`) and performing the floor payload test (`demo_floor_test.mp4`).
-
----
-
 ## ⚙️ Hardware & Electrical Specifications
 
 ### 1. Drive System (4WD Chassis)
@@ -89,39 +75,15 @@ The ESP32 broadcasts as **`ESP32_Motor_Car`** via Classic Bluetooth (`BluetoothS
 
 ---
 
-## 👥 Project Team (ECU)
-
-| Student Name | Student ID | Student Name | Student ID |
-| :--- | :--- | :--- | :--- |
-| **Jana Ehab** | `192400289` | **Renata Ahmed** | `192400444` |
-| **Nadeen Sherif** | `192400343` | **Alaa Hussien** | `192400207` |
-| **Mariz Magdy** | `192400346` | **Ahmed Tarek** | `192400219` |
-| **Malak Ahmed** | `192400508` | **Ahmed Hassan** | `192400184` |
-
----
-
 ## 📄 Documentation
 For detailed power calculations, torque analysis, and floor test observations, refer to the full report in [`docs/ECU_Electrical_Power_Report.pdf`](docs/ECU_Electrical_Power_Report.pdf).
-```[cite: 1, 2, 3, 4, 5]
+```[cite: 1, 2]
 
 ---
 
-## 3. خطوات الرفع على GitHub بالتفصيل
+## 3. خطوات الرفع السريعة
 
-1. **إنشاء المستودع:**
-   * افتح [GitHub](https://github.com) واضغط على **`+`** في الأعلى ثم **New repository**.
-   * اكتب الاسم: `ESP32-Mobile-Robotic-Arm`.
-   * اختر **Public**، وفعل خيار **Add a README file**، ثم اضغط **Create repository**.
-2. **إضافة الكود البرمجي:**
-   * اضغط على **Add file** $\leftarrow$ **Create new file**.
-   * اكتب في خانة اسم الملف: `firmware/mobile_robotic_arm.ino` (كتابة `/` تنشئ المجلد تلقائياً).
-   * الصق الكود البرمجي في المساحة المخصصة، ثم اضغط **Commit changes**.
-3. **رفع الصور والفيديوهات والتقرير:**
-   * قبل الرفع، غير أسماء الملفات على جهازك لتطابق الأسماء في الهيكلة (`robot_front.jpg`, `robot_closeup.jpg`, `app_interface.jpg`, `team_photo.jpg`, `demo_grip.mp4`, `demo_floor_test.mp4`, `ECU_Electrical_Power_Report.pdf`).
-   * لإنشاء مجلد `media`: اضغط **Add file** $\leftarrow$ **Create new file**، واكتب `media/.gitkeep` ثم اضغط **Commit changes**. بعد ذلك ادخل على مجلد `media` واضغط **Add file** $\leftarrow$ **Upload files** وارفع الصور والفيديوهات.
-   * كرر نفس الخطوة لإنشاء مجلد `docs` (`docs/.gitkeep`) وارفع بداخله ملف الـ PDF.
-4. **تحديث واجهة المشروع (`README.md`):**
-   * ارجع للصفحة الرئيسية للمستودع، افتح ملف `README.md` واضغط على أيقونة القلم (Edit).
-   * امسح الموجود والصق الكود المنسق أعلاه بالكامل، ثم اضغط **Commit changes**.
-
-هل تود أن أجهز لك نسخة من الكود البرمجي بتعليقات إنجليزية أيضاً ليكون متناسقاً مع باقي الملفات؟
+1. أنشئ مستودعاً جديداً باسم `ESP32-Mobile-Robotic-Arm` وفعل خيار **Add a README file**.
+2. اضغط **Add file** $\leftarrow$ **Create new file**، واكتب `firmware/mobile_robotic_arm.ino`، والصق الكود البرمجي ثم احفظ (**Commit changes**).
+3. لرفع التقرير: اضغط **Add file** $\leftarrow$ **Create new file**، واكتب `docs/.gitkeep` ثم احفظ، وبعدها ادخل على مجلد `docs` وارفع ملف `ECU_Electrical_Power_Report.pdf`.
+4. افتح ملف `README.md` واضغط على أيقونة القلم (Edit)، والصق المحتوى المنسق أعلاه ثم احفظ.
