@@ -61,14 +61,3 @@ The ESP32 broadcasts as **`ESP32_Motor_Car`** via Classic Bluetooth (`BluetoothS
 | **Elbow (+ / -)** | `B` / `H` | `b` / `h` |
 | **Gripper (Open / Close)** | `K` / `J` | `k` / `j` |
 | **Emergency Stop All** | `S` / `s` / `0` | — |
-
----
-
-## 🚀 Getting Started
-
-1. **Install Arduino IDE** with the **ESP32 Board Manager** installed.
-2. **Install Required Libraries:**
-   * `Adafruit PWM Servo Driver Library`
-   * `BluetoothSerial` & `Preferences` (included in ESP32 core)
-3. **Upload Firmware:** Open `firmware/mobile_robotic_arm.ino`, select your ESP32 board and COM port, and upload.
-4. **Connect & Control:** Pair your smartphone with `ESP32_Motor_Car` using a Bluetooth Serial Controller app (e.g., *Bluetooth Electronics*) and configure the buttons according to the table above.
