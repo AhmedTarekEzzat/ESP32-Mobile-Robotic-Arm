@@ -72,18 +72,3 @@ The ESP32 broadcasts as **`ESP32_Motor_Car`** via Classic Bluetooth (`BluetoothS
    * `BluetoothSerial` & `Preferences` (included in ESP32 core)
 3. **Upload Firmware:** Open `firmware/mobile_robotic_arm.ino`, select your ESP32 board and COM port, and upload.
 4. **Connect & Control:** Pair your smartphone with `ESP32_Motor_Car` using a Bluetooth Serial Controller app (e.g., *Bluetooth Electronics*) and configure the buttons according to the table above.
-
----
-
-## 📄 Documentation
-For detailed power calculations, torque analysis, and floor test observations, refer to the full report in [`docs/ECU_Electrical_Power_Report.pdf`](docs/ECU_Electrical_Power_Report.pdf).
-```[cite: 1, 2]
-
----
-
-## 3. خطوات الرفع السريعة
-
-1. أنشئ مستودعاً جديداً باسم `ESP32-Mobile-Robotic-Arm` وفعل خيار **Add a README file**.
-2. اضغط **Add file** $\leftarrow$ **Create new file**، واكتب `firmware/mobile_robotic_arm.ino`، والصق الكود البرمجي ثم احفظ (**Commit changes**).
-3. لرفع التقرير: اضغط **Add file** $\leftarrow$ **Create new file**، واكتب `docs/.gitkeep` ثم احفظ، وبعدها ادخل على مجلد `docs` وارفع ملف `ECU_Electrical_Power_Report.pdf`.
-4. افتح ملف `README.md` واضغط على أيقونة القلم (Edit)، والصق المحتوى المنسق أعلاه ثم احفظ.
